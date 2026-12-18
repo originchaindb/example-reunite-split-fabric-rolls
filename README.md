@@ -1,6 +1,6 @@
 # Reunite split fabric rolls
 
-**Textile dyeing** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3205) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#reunite-split-fabric-rolls)
+**Textile dyeing** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3205)
 
 **Can we find more of the same colour batch?** A curtain maker runs short of fabric. The colour name on a label can hide small differences between dye batches.
 
